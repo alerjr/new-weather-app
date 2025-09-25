@@ -140,6 +140,10 @@ const buscarClima = async () => {
   color: #000;
 }
 
+.container{
+  min-height: 100vh;
+}
+
 input,
 input::placeholder {
   color: white;

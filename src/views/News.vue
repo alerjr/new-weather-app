@@ -128,6 +128,7 @@ p{
 
 .login {
   padding: 2rem;
+  min-height: 100vh;
   margin: auto;
 }
 </style>

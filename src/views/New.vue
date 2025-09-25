@@ -113,7 +113,7 @@ function openEdit(item) {
   <div class="d-lg-flex d-block text-light">
     <Navbar />
     <!-- tela de login -->
-    <div class="login col-lg-4 min-vh-100" v-if="user">
+    <div class="login col-lg-4" v-if="user">
       <div class="d-flex justify-content-around">
         <p>
           Bem-vindo,<br />
